@@ -1,0 +1,259 @@
+//////////////////////////////////////////////////////////////////////////
+// Dodatkowe lub zmienione kwestie, które nie wskazują miejsca morderstw //
+// i określają czas wydarzeń w bardziej ogólny sposób                    //
+//////////////////////////////////////////////////////////////////////////
+
+// Alan Blackblade (AlanBl) – zmieniona kwestia
+@2000	= ~Och, niemalże każdy. Pytanie, kto miałby motyw? Ludzie wskazują na różne osoby. Najczęściej mówi się, że to ci sami, co pozabijali tamtych kupczyków Żelaznego Tronu, choć nikt nie wie nic pewnego. Ja byłbym gotów zaryzykować twierdzenie, że inni Książęta też są w niebezpieczeństwie, Eltan zresztą już jest bliski śmierci. Wyniszcza go jakaś choroba, która nie poddaje się leczeniu. A dziś niełatwo sobie wyobrazić chorobę, której nie da się uleczyć. Moim zdaniem bardziej prawdopodobna jest trucizna.~
+
+// Strażnik Płomiennej Pięści na moście (FLAMC7)
+@2001	= ~Książę Eltan? Leży na łożu śmierci. Teraz dowodzi tu Angelo Dosan.~
+@2002	= ~Mamy rozkaz złapać grupę najemników odpowiedzialnych za zamordowanie kupców Żelaznego Tronu.~
+
+// Szlachcic lub mieszkaniec miasta (NOBLBA)
+@2003	= ~Mam nadzieję, że ci szubrawcy, którzy zamordowali tych biednych kupców, zostaną złapani. Z tego co słyszałem, próbowali wrobić Żelazny Tron w to, co naprawdę zrobili ci z Amn. I pomyśleć, że książę Eltan zaufał amnijskim szpiegom!~
+
+// Delthyr (Harfiarz) (DELTHY)
+@2004	= ~Dobrze więc. Jestem Delthyr i reprezentuję tych spod znaku harfy. Szukam was już od wielu tygodni. Ostatnio sprawy przybrały jeszcze gorszy obrót – jeśli chcecie, opowiem wam wszystko, co będzie wam potrzebne.~
+@2005	= ~Zabito zastępcę dowódcy Płomiennej Pięści, Scara. Wielki Książę Eltan zaniemógł na jakąś tajemniczą chorobę i nikt nie ma pojęcia, jak długo jeszcze pożyje. Najważniejsza wieść wiąże się z waszym niedawnym zatargiem z Żelaznym Tronem. Zostaliście oskarżeni o zamordowanie jego przywódców. Wszyscy są przekonani, że jesteście agentami Amn. Myślą, że wasza walka z Żelaznym Tronem była tylko zasłoną dla waszych szpiegowskich planów. Nowy przywódca Żelaznego Tronu wyznaczył nagrodę za wasze głowy. Płomienna Pięść ma nakaz was aresztować. Zanim dodam coś jeszcze, powiedzcie mi – czy naprawdę jesteście winni?~
+@2006	= ~Nasza sieć odkryła, że Żelazny Tron planuje przejąć władzę we Wrotach Baldura. W waszym interesie leży zorientowanie się, co tak naprawdę knują. Może dowiedzielibyście się czegoś, ponownie dostając się do cytadeli? Wiem, że macie teraz nie lada kłopoty, ale wiecie o Żelaznym Tronie więcej, niż ktokolwiek inny. Jeżeli macie jakieś pytania, lepiej zadajcie je teraz, gdyż nie będzie mnie w okolicy przez kilka następnych dni.~
+
+// Kolvar (Zhent) (KOLVAR)
+@2007	= ~Wydaje się, że większość szych we Wrotach myśli, że zabiliście ich na zlecenie Amn. Chyba komuś bardzo zależy na podburzeniu mieszkańców miasta przeciwko Amn. Teraz wszyscy powtarzają te brednie o Amn i ich „inwazji”, a według mnie to wierutna bzdura. Jeżeli jeszcze nie słyszeliście, to zamordowano Scara, zastępcę dowódcy Płomiennej Pięści. Wielki Książę Eltan leży zmożony jakąś tajemniczą chorobą, na którą jego medyk nic nie może poradzić. Słyszałem, że Sarevok, nowy przywódca Żelaznego Tronu, szykuje się do przejęcia władzy we Wrotach Baldura. Radzę wam, żebyście zajęli się tym „Sarevokiem” – może nawet powinniście ponownie włamać się do cytadeli Żelaznego Tronu? Macie jakieś pytania? Jeżeli tak, to lepiej pytajcie teraz, bo wybieram się do Ciemnej Warowni złożyć raport.~
+@2008	= ~Mogę wam opowiedzieć o wielu różnych rzeczach. Może jeszcze nie słyszeliście, że Scar, zastępca dowódcy Płomiennej Pięści, został zamordowany. Wielkiego Księcia Eltana zmogła zaś jakaś tajemnicza choroba i nawet jego nadworny medyk nic nie może na to poradzić. Z tego, co słyszałem, Sarevok, nowy przywódca Żelaznego Tronu, chce przejąć władzę nad Wrotami Baldura.~
+
+// Husam (Złodziej Cienia) (HUSAM)
+@2009	= ~Sześć, chłopaki. Pamiętasie jeszcze starego kumpla, Husama. *czka* Dobsze was znowu widzieć. Dużo się tu działo. He, he, rószne rzeczy się słyszało. Na pszykład, że jesteście poszukiwani za morderstwo. Więc jesteście sabójcami. Mimo to, wsiąż was lubię. Aha, mam soś dla was. Chcecie posłuchać?~
+@2010	= ~W porządku. Przede wszystkim, naprawdę nazywam się Husam. Nigdy nie miałem żadnego interesu we Wrotach Baldura. Moi towarzysze i ja należymy do organizacji zwanej Złodziejami Cienia; na pewno o nas słyszeliście. Jestem we Wrotach z powodu kłamstw, jakie są tu rozpuszczane o naszej organizacji i o całym Amn. Chyba się domyśliliście, że wrobiono was w rolę amnijskich zabójców. Także odpowiedzialność za śmierć Księcia Entara Srebrnej Tarczy i jego zastępcy, Scara, zwala się na Złodziei Cienia. A my nie mieliśmy z tym nic wspólnego. Ktoś wkłada mnóstwo wysiłku, by zwaśnić ze sobą Wrota Baldura i Amn. A Amn nigdy nie chciało wojny z tym miastem i na pewno nie jest odpowiedzialne za problemy, które pojawiły się ostatnio w tym rejonie. Wszystko to sprawka Żelaznego Tronu, a konkretnie Sarevoka. Teraz gdy powiedziałem wam, kim naprawdę jestem, może wy powiecie mi, kim tak naprawdę jesteście?~
+
+// Kupiec Żelaznego Tronu na pierwszym piętrze (IRONME)
+@2011	= ~Cóż, przyjaciele, jeżeli chcecie spotkać przywódców Żelaznego Tronu, znajdziecie ich na najwyższym piętrze. Prowadzą jednak ważne obrady i nie życzą sobie, by im przeszkadzano.~
+
+// Płomienna Pięść (FLAMAL)
+@2012	= ~Aldeth Sashenstar poinformował mnie, że w tym domu ukrywają się mordercy przywódców Żelaznego Tronu. Jednak teraz, gdy staliśmy się przyjaciółmi, widzę, że nie wyglądasz mi na mordercę.~
+
+// Barman w siedzibie Żelaznego Tronu (BART6)
+@2013	= ~Z Sembii, co? Jeżeli szukacie Rieltara lub Brunosa, to znajdziecie ich piętro wyżej. Prowadzą jednak ważne obrady i mogą się rozzłościć, jeśli ktoś im przeszkodzi.~
+
+// Kupcy na trzecim piętrze siedziby Żelaznego Tronu (IRONM3)
+@2014	= ~Ach, patrzcie, jacyś nowi. Czy to nie wy przybyliście właśnie z zapasami z Ordulin? Jeżeli szukacie Rieltara lub Brunosa, to znajdziecie ich piętro wyżej, lecz przygotowują się do ważnych negocjacji.~
+
+// Thaldorn (jeden z przywódców Żelaznego Tronu) (THALDO)
+@2015	= ~Pozostali przywódcy, Brunos i Rieltar, naradzają się w pokoju obok, na końcu korytarza. Czy teraz pozwolicie mi odejść, proszę?~
+@2016	= ~Jestem jednym z przywódców zachodniej gałęzi Żelaznego Tronu. Pozostali przygotowują się do pertraktacji z Rycerzami Tarczy. Rozpuszczamy plotki o tym, że to Zhentarimowie są odpowiedzialni za wszystkie kłopoty w okolicy. Próbujemy w ten sposób doprowadzić do napięcia w stosunkach między Wrotami Baldura a Amn. Ponieważ żelazo jest najważniejszym surowcem potrzebnym w czasie wojny, rząd Wrót Baldura będzie musiał się do nas zgłosić, jeżeli zechce je kupić. Wykorzystując najemników Czarnego Szponu i Chłodu, utrudniliśmy handel żelazem w rejonie. Jedyna kopalnia rudy żelaza jest w Nashkel, ale tam także wtrąciliśmy swoje trzy gorsze. W Kniei Otulisko mamy własną kopalnię. Kiedy rząd Wrót Baldura przyjdzie do nas po żelazo, będziemy mogli zażądać wysokich stawek i wtedy staniemy się największą potęgą kupiecką w rejonie.~
+
+// Kupiec na czwartym piętrze (IRONM4)
+@2017	= ~Oni... oni są na górze i przygotowują się do jakiegoś ważnego spotkania.~
+@2018	= ~Jeżeli szukacie Rieltara i Brunosa, to znajdziecie ich piętro wyżej. Przygotowują się do jakiegoś tajnego spotkania.~
+
+// Lauden (LAUDEN)
+@2019	= ~Czy to groźba? Czekaj no... to was... was poszukują za morderstwo! Jesteście tymi, co zabili przywódców Żelaznego Tronu! Sarevok wydał wasz rysopis i żołnierze Płomiennej Pięści mają was zabić, gdy tylko zobaczą! Proszę, nie róbcie mi krzywdy! Przysięgam, że nikomu nie powiem, że was widziałem!~
+
+// Sorrel (kapłan Płomiennej Pięści) (SORREL)
+@2020	= ~Byliśmy nieco zajęci. Dlaczego pytasz?~
+
+// Szlachcic (NOBLBAZ)
+@2021	= ~Wy... wyglądacie znajomo. Gdybym nie był pewien, iż się mylę, rzekłbym, że jesteście łotrzykami, co wymordowali tamtych kupców Żelaznego Tronu! Płomienna Pięść rozesłała opisy i szkice, a wy pasujecie do nich, jak ulał! Jazda mi stąd!~
+@2022	= ~Nie zbliżajcie się, proszę. Nie ufam nikomu, teraz gdy mordercy hulają na wolności. Zamordowano kilku kupców Żelaznego Tronu, a ci, co tego dokonali, mogą być wszędzie. Mogą być nawet i tu. Bez naszej wiedzy.~
+@2023	= ~Czy to groźba? Czekaj no... to was... was poszukują za morderstwo! Jesteście tymi, co zabili przywódców Żelaznego Tronu! Sarevok wydał wasz rysopis i żołnierze Płomiennej Pięści mają was zabić, gdy tylko zobaczą! Proszę, nie róbcie mi krzywdy! Przysięgam, że nikomu nie powiem, że was widziałem!~
+
+// Mieszkaniec miasta (FTOWBAZ)
+@2024	= ~Nie chcę, byście mi zawracali głowę. Kto wie, kim jesteście? Gdzieś tu czyhają mordercy i słyszałam, że całkiem szaleni. Pozabijali tych biednych kupców. Sarevok wszystkiemu położy kres. Płomienna Pięść ani chybi pracuje dla niego.~
+
+// Szlachcic (NOBWBAZ)
+@2025	= ~A kimże jesteście, wy, co ośmielacie się mi grozić? Spójrzmy na was, hmmm? Wyglądacie mi na opryszków, o których słyszałam, tych, co przypisuje się im zabójstwa przywódców Żelaznego Tronu. Ale pewnie tylko ich udajecie, by wyglądać bardziej groźnie. Nie wierzę wam ani na jotę. Wyglądacie jak pospolici śmieciarze. Precz!~
+
+// Pogłoski w Beregoście, Wrotach Baldura i Gospodzie Pod Pomocną Dłonią (RBEREG, RBALDU i RFRIEN)
+@2026	= ~Słyszeliście o morderstwach? Wygląda na to, że zabici zostali przywódcy Żelaznego Tronu. Dokonali tego ci sami ludzie, którzy pomogli w kopalniach Nashkel. Mówią, że to agenci z Amn. Tak czy inaczej, syn jednego z zabitych został nowym przywódcą. Mówią, że ma na imię Sarevok.~
+
+// Gregor, syn Brunosa, przywódcy Żelaznego Tronu (GREGOR)
+@2027	= ~Choć wasza gotowość powinna robić na mnie wrażenie, to tak się nie dzieje. Wedle moich wyobrażeń, trochę się spóźniliście. Wodzowie... zachodniego oddziału Żelaznego tronu... mój ojciec i przyjaciele... wszyscy trzej nie żyją. Zamordowano ich, a ja powinienem był to przewidzieć!~
+
+// Wirthing, kupiec w siedzibie Żelaznego Tronu (WIRTHI)
+@2028	= ~Cóż, witaj <CHARNAME>. Myślę, że należało się ciebie spodziewać. Sprawy z Brunosem i Rieltarem niefortunnie trochę się pogmatwały, co?~
+
+// Cythandria, jedna z kobiet Sarevoka (CYTHAN)
+@2029	= ~Mmmm... a więc wróciliście. Gdybyś był mądry, <CHARNAME>, zostawiłbyś to wszystko. Nie wiem, jak udało wam się ujść pułapkom, jakie mój mistrz na was zastawił, ale dalej już nie dotrzecie. Dlaczego wróciliście? Sądziłam, że ruszycie bezpośrednio za Sarevokiem.~ ~Mmmm... a więc wróciliście. Gdybyś była mądra, <CHARNAME>, zostawiłabyś to wszystko. Nie wiem, jak udało wam się ujść pułapkom, jakie mój mistrz na was zastawił, ale dalej już nie dotrzecie. Dlaczego wróciliście? Sądziłam, że ruszycie bezpośrednio za Sarevokiem.~
+
+// Garrick, jeśli zainstalowano BG1 NPC Project (%GARRICK_JOINED%)
+@2030	= ~To z pewnością był nie lada zaszczyt, Garricku. Ruszajmy jednak. Czekają na nas pająki.~
+@2031	= ~Podoba mi się twój zapał, ale półki przejrzymy później, Garricku. Najpierw musimy zająć się pająkami.~
+@2032	= ~To będzie musiało poczekać, Garricku. Najpierw musimy zająć się pająkami.~
+
+////////////////////////
+// Dialogi nowego zadania //
+////////////////////////
+
+// Bentley
+@2100	= ~Wybacz, panie. Przybyli tu ludzie z Candlekeep i wypytywali o ciebie. Prosili, bym ci to przekazał, jeśli cię spotkam.~ ~Wybacz, pani. Przybyli tu ludzie z Candlekeep i wypytywali o ciebie. Prosili, bym ci to przekazał, jeśli cię spotkam.~
+@2101	= ~Wybacz, panie. Przybyli tu ludzie z Candlekeep i wypytywali o poszukiwacza przygód imieniem <CHARNAME>. Prosili, bym mu to przekazał, jeśli go spotkam.~ ~Wybacz, pani. Przybyli tu ludzie z Candlekeep i wypytywali o poszukiwaczkę przygód imieniem <CHARNAME>. Prosili, żebym jej to przekazał, jeśli ją spotkam.~
+
+// Scar
+@2102	= ~Aha, jeszcze jedno. Posłaniec z Candlekeep szukał tych, którzy oczyścili kopalnie Nashkel. Prosili, bym wam to przekazał, jeśli was spotkam.~
+
+// Strażnik Wrót (KEEPER)
+@2103	= ~Witaj ponownie, <CHARNAME>. Tethoril uprzedził mnie o twoim przybyciu. Powiedział, że możesz odwiedzić przyjaciół, odpocząć i uzupełnić zapasy. Kiedy zechcesz zabrać się za oczyszczanie katakumb, znajdziesz go na najwyższym piętrze biblioteki.~
+
+// Dreppin
+@2104	= ~To straszne! Czego to ludzie nie zrobią dla paru dodatkowych sztuk złota!~
+@2105	= ~Tak, ludzie przybywają zewsząd, żeby zobaczyć tutejsze księgi. I to najróżniejsi: bardowie, szlachcice, kapłani, magowie. Byli tu nawet Volo i Elminster, pamiętasz? Kto wie, może któregoś dnia zajrzy do nas sam stary Drizzt.~
+
+// Parda
+@2106	= ~Och, <CHARNAME>, słyszałem o twoim powrocie! Tak się cieszę, że zajmiesz się katakumbami. Koniecznie zaopatrz się w porządną ochronę przed trucizną. Te pająki są potworne.~
+
+// Fuller
+@2107	= ~Żelazny Tron? Bogowie, masz z nimi pełne ręce roboty. Uważaj na siebie, dobrze?~
+
+// BG1RE Camryn
+@2108	= ~Dobrze cię widzieć, <CHARNAME>. Naprawdę muszę ci podziękować.~
+@2109	= ~Zwróciłeś mi życie, <CHARNAME>. Jeśli oboje przetrwamy nadchodzące dni, może kiedyś jeszcze spotkamy się wszyscy przy kielichu i wzniesiemy toast za życie.~ ~Zwróciłaś mi życie, <CHARNAME>. Jeśli oboje przetrwamy nadchodzące dni, może kiedyś jeszcze spotkamy się wszyscy przy kielichu i wzniesiemy toast za życie.~
+@2110	= ~Tamah i ja zamierzamy razem wyruszyć do Wrót Baldura. Zatrzymamy się w najlepszej gospodzie, na jaką będzie nas stać, i spróbujemy poznać się na nowo. A potem? Kto wie... Sądząc jednak po błysku, który wciąż widzę w jej oczach, kiedy na mnie patrzy, przyszłość może okazać się naprawdę piękna. Dopóki jest przy mnie, mój lęk wydaje się bardziej... znośny.~
+@2111	= ~Ja... do ciebie też napisałem list. Nie wiedziałem, czy jeszcze się spotkamy, więc zrobiłem to tak, jak robiłem przez ostatnie trzydzieści lat. *śmieje się*~
+@2112	= ~Żegnaj, <CHARNAME>. I jeszcze raz dziękuję.~
+
+// Karan
+@2113	= ~Pająki, Karanie. Ogromne pająki! Tylko się z tobą droczę. Nie powinny sprawić mi większego kłopotu.~
+@2114	= ~Ty łobuzie! Od dnia, w którym odszedłeś, to miejsce już nie jest takie samo. Witaj w domu.~ ~Ty łobuzico! Od dnia, w którym odeszłaś, to miejsce już nie jest takie samo. Witaj w domu.~
+
+// Kapłan (POGHM10)
+@2115	= ~Witaj ponownie, <CHARNAME>. Mam nadzieję, że katakumby nie okażą się dla ciebie zbyt wymagające.~
+
+// Strażnik (WATCH9)
+@2116	= ~Witaj w domu, <CHARNAME>.~
+
+// Tethoril (TETHTO2) przenosi drużynę do sekretnej komnaty biblioteki
+@2117	= ~Ach, <CHARNAME>! Cieszę się, że przybyłeś. Przez te pająki ledwie możemy postawić stopę w katakumbach. Możemy ruszać?~ ~Ach, <CHARNAME>! Cieszę się, że przybyłaś. Przez te pająki ledwie możemy postawić stopę w katakumbach. Możemy ruszać?~
+@2118	= ~Tak, wszystko gotowe.~
+@2119	= ~Jeszcze nie. Wrócę, gdy będę gotów.~ ~Jeszcze nie. Wrócę, gdy będę gotowa.~
+@2120	= ~Jesteś już gotów oczyścić katakumby?~ ~Jesteś już gotowa oczyścić katakumby?~
+@2121	= ~Wejście chronią zabezpieczenia, które nie pozwalają nikomu dostać się tam przypadkiem. Muszę przenieść cię do sekretnej komnaty w bibliotece, z której można wejść do katakumb. Aby położenie tego przejścia pozostało tajemnicą, wydostaniesz się stamtąd wyłącznie przez połączone z nimi tunele prowadzące na zewnątrz.~
+@2122	= ~Wróć do mnie, kiedy uporasz się z plagą, a otrzymasz nagrodę.~
+@2123	= ~Jak ominę Strażnika Wrót?~
+@2124	= ~Powiedziałem mu, że do odwołania możesz swobodnie wchodzić i wychodzić.~
+@2125	= ~Powodzenia, <CHARNAME>, choć wątpię, by było ci potrzebne.~
+
+// Strażnik Wrót (KEEPER)
+@2126	= ~Witaj ponownie, <CHARNAME>. Wejdź.~
+@2127	= ~Wracaj prędko, <CHARNAME>.~
+
+// Arkanis (ARKANI3)
+@2128	= ~Zaryzykowałbym twierdzenie, że to był sobowtórniak. Aż strach pomyśleć, jaki nikczemny plan knuli.~
+@2129	= ~Cokolwiek planowali, pokrzyżujmy im szyki razem!~
+@2130	= ~Wolę, byś ostrzegł Tethorila i Strażnika Wrót. Ja zajmę się sobowtórniakami.~
+@2131	= ~Twoja pomoc będzie bardzo mile widziana!~
+@2132	= ~Dobrze, dziecko. Prowadź!~
+@2133	= ~Jak rozkażesz, tak się stanie, mój stary druhu. Chodź, Deder... <CHARNAME> przemówił.~ ~Jak rozkażesz, tak się stanie, moja stara druhno. Chodź, Deder... <CHARNAME> przemówiła.~
+
+// Diarmid, sługa Sarevoka w jaskiniach pod Candlekeep (DIARMID)
+@2134	= ~Dokąd idziesz, Prat? Nie mogłeś już skończyć... To ty, Prat, prawda? Chwileczkę! Ty nie jesteś Prat!~
+@2135	= ~Ani kroku. Mam kilka pytań.~
+@2136	= ~Nie ma mowy, koleś!~
+
+// Prat, sługa Sarevoka w jaskiniach pod Candlekeep (PRAT)
+@2137	= ~Kim jesteś? Jak udało ci się ominąć naszych... Kim ty jesteś?!~
+@2138	= ~Mógłbym zapytać o to samo! Kim jesteś i co tutaj robisz?~ ~Mogłabym zapytać o to samo! Kim jesteś i co tutaj robisz?~
+@2139	= ~Cholera! Mamy poważne kłopoty...~
+
+// Strażnik Bramy (GATEWA2)
+@2140	= ~Witaj w domu, <CHARNAME>. Dobrze cię znowu widzieć.~
+@2141	= ~Dobrze się tutaj spisałeś, <CHARNAME>. Nie zapomnimy o tym.~ ~Dobrze się tutaj spisałaś, <CHARNAME>. Nie zapomnimy o tym.~
+
+// Arkanis (ARKANI3)
+@2142	= ~Dobrze, że udało ci się oczyścić te katakumby! Kto wie, co mogłoby się wydarzyć...~
+
+// Tethoril (TETHTO2), zakończenie zadania z 5. rozdziału
+@2143	= ~Ulżyło mi na twój widok, dziecko. Arkanis opowiedział nam, co znaleźliście. Sobowtórniaki... Aż strach pomyśleć, co planowali.~
+@2144	= ~Cokolwiek to było, nic dobrego. Na dole znajdowały się kopie niemal wszystkich mieszkańców twierdzy.~
+@2145	= ~Ponownie zapieczętujemy wejście do jaskiń pod twierdzą. Ktoś musiał odkryć, jak usunąć zabezpieczające je bariery.~
+@2146	= ~Pora na twoją nagrodę. Dwa tysiące sztuk złota, które obiecaliśmy za oczyszczenie katakumb z pająków, to zdecydowanie za mało w porównaniu z tym, co dla nas zrobiłeś.~ ~Pora na twoją nagrodę. Dwa tysiące sztuk złota, które obiecaliśmy za oczyszczenie katakumb z pająków, to zdecydowanie za mało w porównaniu z tym, co dla nas zrobiłaś.~
+@2147	= ~Przyjmij to wraz z naszą wdzięcznością. Od tej pory możesz również przychodzić i odchodzić, kiedy tylko zechcesz. Twoja dawna komnata będzie czekała wyłącznie na ciebie. Nie sposób wyrazić, jak bardzo jesteśmy ci wdzięczni.~
+@2148	= ~Zostań i korzystaj z biblioteki tak długo, jak zechcesz. Jeśli tego pragniesz, Candlekeep znów jest twoim domem.~
+@2149	= ~Witaj, dziecko.~
+@2151	= ~Zanim zapomnę, Gorion pozostawił to wśród swoich rzeczy. Jest zaadresowane do ciebie. Chciałem się upewnić, że już je widziałeś.~ ~Zanim zapomnę, Gorion pozostawił to wśród swoich rzeczy. Jest zaadresowane do ciebie. Chciałem się upewnić, że już je widziałaś.~
+
+// Strażnik Bramy (GATEWA2)
+@2150	= ~Będziemy też regularnie patrolować okolicę, żeby przejście już na zawsze pozostało zapieczętowane.~
+
+// @2151 znajduje się wyżej, wśród kwestii Tethorila
+
+//////////////////////////////////
+// Alternatywne dialogi 6. rozdziału //
+//////////////////////////////////
+
+// Książę Eltan (DEltan)
+@2200	= ~Aha, jeszcze jedno. Przybył posłaniec z Candlekeep. Udało im się oczyścić katakumby z tylu pająków, by mogli znów z nich korzystać. Zlecenie nie będzie wam już potrzebne.~
+
+// Cythandria (CYTHA)
+@2201	= ~Tam są! To oni zabili Rieltara i Brunosa!~
+@2202	= ~Tam jest! To on zabił Rieltara i Brunosa!~ ~Tam jest! To ona zabiła Rieltara i Brunosa!~
+
+/////////////////////
+// Wpisy do dziennika //
+/////////////////////
+
+@3000	= ~Pijany Husam powiedział nam, że przywódcy Żelaznego Tronu wybierają się do Candlekeep. Nie wiemy, w jakim celu.~
+
+@3001	= ~Katakumby Candlekeep
+
+W Candlekeep szukają kogoś, kto oczyści katakumby z plagi pająków.~
+
+@3002	= ~Katakumby Candlekeep
+
+Strażnik Wrót polecił mi odnaleźć Tethorila na najwyższym piętrze biblioteki, gdy będziemy gotowi oczyścić katakumby.~
+
+@3003	= ~Katakumby Candlekeep
+
+Tethoril przeniósł mnie do katakumb przez sekretną komnatę w bibliotece. Jedyna droga powrotna prowadzi przez katakumby i jaskinie pod twierdzą. Poprosił, byśmy wrócili do niego po uporaniu się z plagą.~
+
+@3004	= ~Katakumby Candlekeep
+
+Tethoril był uradowany, że powstrzymaliśmy nikczemny spisek sobowtórniaków. Bramy Candlekeep znów stoją przede mną otworem, a twierdza może ponownie stać się moim domem, jeśli tylko tego zechcę.~
+
+@3010	= ~Rozdział szósty
+
+Z błogosławieństwem księcia Eltana mam wreszcie prawo i pozwolenie, ba, wręcz obowiązek, dokładnie zbadać siedzibę Żelaznego Tronu we Wrotach Baldura. Jestem coraz bliżej tych, którzy odpowiadają za śmierć Goriona i nieustannie ścigają mnie po całym Wybrzeżu Mieczy. Jeszcze tylko trochę...~
+
+@3011	= ~Śledztwo w sprawie Żelaznego Tronu
+
+Z przeprowadzonego śledztwa wynika, że przywódcy Żelaznego Tronu zamierzali udać się na spotkanie w Candlekeep. Ktoś jednak zabił ich, nim zdążyli wyruszyć. Muszę natychmiast powiadomić księcia Eltana. Może sobowtórniaki miały się pod nich podszyć, tak jak pod Emisariusz Tar?~
+
+@3012	= ~Rozdział siódmy
+
+Sprawy nagle przybrały katastrofalny obrót. Oskarżono mnie o zamordowanie przywódców Żelaznego Tronu. Bez wątpienia znacznie pomnoży to liczbę tych, którzy czyhają na moje życie.~
+
+@3100	= ~Camryn i Tamah
+
+Camryn i Tamah odnaleźli się nawzajem i razem opuścili Candlekeep.~
+
+// Wpisy, które trzeba usunąć, ponieważ nie można zamknąć istniejących
+@3200   = ~Camryn i Tamah
+
+Camryn, główny skryba Candlekeep, pisał listy miłosne do swojej dawnej ukochanej, Tamah, która opuściła go jakiś czas temu. Ukrywał je w grzbietach przepisywanych przez siebie ksiąg. Po opuszczeniu Candlekeep muszę zwracać uwagę na książki nieco grubsze niż zwykle.~
+
+@3201  = ~Camryn i Tamah
+
+Tamah odeszła, by przemyśleć swój związek z Camrynem. Musi teraz zdecydować, czy do niego wróci, czy rozpocznie nowe życie.~
+
+@3202  = ~Camryn i Tamah
+
+Tamah odeszła, by przemyśleć swój związek z Camrynem. Musi teraz zdecydować, czy do niego wróci, czy rozpocznie nowe życie. Kto wie, możliwe, że jeszcze spotkam ich oboje, być może nawet w bibliotece Candlekeep?~
+
+@3203  = ~Camryn i Tamah
+
+W grzbiecie książki, którą przynieśliśmy Phlydii, znajdował się list miłosny. Powiedziała, że rozpoznaje pismo Camryna, głównego skryby Candlekeep. Muszę zanieść mu ten list.~
+
+@3204  = ~Camryn i Tamah
+
+Odnaleźliśmy Tamah! Była zamieniona w kamień. Uwolniliśmy ją, a teraz będzie czekać w Gospodzie Feldeposta w Beregoście.~
+
+@3205  = ~Camryn i Tamah
+
+Nie mieliśmy ochoty rozmawiać z Tamah o Camrynie i jego listach, ale z pewnością zainteresują ją wszystkie listy, które uda mi się odnaleźć.~
+
+@3206  = ~Camryn i Tamah
+
+Tamah z pewnością zainteresują wszystkie listy Camryna, które uda mi się odnaleźć.~
+
+@3207  = ~Camryn i Tamah
+
+Zażądaliśmy od tej idiotki należytej zapłaty, a ona oddała mi swój dom. Stoi nad jeziorem, nieco na południe od Beregostu. Nie ma pojęcia, jak długo pozostawał opuszczony.~
