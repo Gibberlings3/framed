@@ -85,6 +85,15 @@ LANGUAGE ~Chinese~ ~schinese~
 	~weidu_external/workspace/framed/languages/schinese/setup.tra~
 	~framed/languages/schinese/cases.tra~
 	~weidu_external/workspace/framed/languages/schinese/cases.tra~
+
+LANGUAGE ~Polish (by my_summertime, SoM Membress, part of CoB Clan)~ ~polish~   
+	~framed/languages/polish/game.tra~
+	~weidu_external/workspace/framed/languages/polish/game.tra~
+	~framed/languages/polish/setup.tra~
+	~weidu_external/workspace/framed/languages/polish/setup.tra~
+	~framed/languages/polish/cases.tra~
+	~weidu_external/workspace/framed/languages/polish/cases.tra~
+	
 ////////////////////////////////////////////////
 // PPROVIDE 2 DIFFERENT VERSIONS OF CHAPTER 6 //
 ////////////////////////////////////////////////
